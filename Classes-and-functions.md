@@ -6,6 +6,22 @@ Here you will find information on the different classes and functions used.
 
 Generates a tile queue, with length _MaxSize_, from which the player's tiles are drawn and placed in their hands.
 
+ * **`QueueOfTiles.IsEmpty(self)`**
+
+Returns True if the `TileQueue` is empty, or False if not.
+
+ * **`QueueOfTiles.Remove(self)`**
+
+Unless the empty, modifies the `TileQueue` by removing tiles from the beginning of the list.
+
+ * **`QueueOfTiles.Add(self)`**
+
+Adds random tiles to the end of the `TileQueue`, sourced from the `TileLibrary` possible tiles.
+
+ * **`QueueOfTiles.Show(self)`**
+
+Prints the contents of the `TileQueue` on screen.
+
 ## Functions
 ### `CreateTileLibrary()`
 
@@ -46,3 +62,25 @@ Adds tiles from the `TileQueue` to the player's hand (`PlayerTiles`) depending o
 ### `FillHandWithTiles(TileQueue, PlayerTiles, MaxHandSize)`
 
 Refills the player's hand (`PlayerTiles`) with tiles from the `TileQueue` until reaching the `MaxHandSize`.
+
+### `GetScoreForWord(Word, TileDictionary)`
+
+### `UpdateAfterAllowedWord(Word, PlayerTiles, PlayerScore, PlayerTilesPlayed, TileDictionary, AllowedWords)`
+
+### `UpdateScoreWithPenalty(PlayerScore, PlayerTiles, TileDictionary)`
+
+### `GetChoice()`
+
+### `GetNewTileChoice()`
+
+### `DisplayTilesInHand(PlayerTiles)`
+
+### `HaveTurn(PlayerName, PlayerTiles, PlayerTilesPlayed, PlayerScore, TileDictionary, TileQueue, AllowedWords, MaxHandSize, NoOfEndOfTurnTiles)`
+
+### `DisplayWinner(PlayerOneScore, PlayerTwoScore)`
+
+### `PlayGame(AllowedWords, TileDictionary, RandomStart, StartHandSize, MaxHandSize, MaxTilesPlayed, NoOfEndOfTurnTiles)`
+
+### `DisplayMenu()`
+
+### `Main()`
