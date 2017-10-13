@@ -3,7 +3,6 @@ Here you will find information on the different classes and functions used.
 
 ## Classes
 ### `QueueOfTiles(MaxSize)`
-
 Generates a tile queue, with length _MaxSize_, from which the player's tiles are drawn and placed in their hands.
 
  * **`QueueOfTiles.IsEmpty(self)`**
@@ -24,35 +23,27 @@ Prints the contents of the `TileQueue` on screen.
 
 ## Functions
 ### `CreateTileLibrary()`
-
 Generates the list of tiles available for use in the game.
 
 ### `CreateTileDictionary()`
-
 Generates a variable containing the weight of each tile using the `dict()` type to assign each tile a value individually.
 
 ### `DisplayTileValues(TileDictionary, AllowedWords)`
-
 When called, prints each tile in the `TileDictionary` and its weight.
 
 ### `GetStartingHand(TileQueue, StartHandSize`)
-
 Generates the player's starting hand, sourcing tile from the `TileQueue` and filling it until reaching the value of `StartHandSize`.
 
 ### `LoadAllowedWords()`
-
 Loads the dictionary file of allowed words and adds its contents to a list.
 
 ### `CheckWordIsInTiles(Word, PlayerTiles)`
-
 Checks that each letter of the player's word is present in the player's hand of tiles. The number of letters missing are totaled, and if they are greater than the number of wildcards held, the check fails.
 
 ### `CheckWordIsValid(Word, AllowedWords)`
-
 Compares the player's word with the dictionary list, stopping upon finding a match. If no match is found, the word is invalid.
 
 ### `AddEndOfTurnTiles(TileQueue, PlayerTiles, NewTileChoice, Choice)`
-
 Adds tiles from the `TileQueue` to the player's hand (`PlayerTiles`) depending on their `NewTileChoice`:
 1. Replaces the same number of tiles used in the player's word (`Choice`)
 1. Replaces three tiles
@@ -60,27 +51,37 @@ Adds tiles from the `TileQueue` to the player's hand (`PlayerTiles`) depending o
 1. Replaces no tiles
 
 ### `FillHandWithTiles(TileQueue, PlayerTiles, MaxHandSize)`
-
 Refills the player's hand (`PlayerTiles`) with tiles from the `TileQueue` until reaching the `MaxHandSize`.
 
 ### `GetScoreForWord(Word, TileDictionary)`
+Calculates the points value for the player's `Word`, taking into account the length and individual tile values found in `TileDictionary`.
 
 ### `UpdateAfterAllowedWord(Word, PlayerTiles, PlayerScore, PlayerTilesPlayed, TileDictionary, AllowedWords)`
+Updates the player's hand of tiles (`PlayerTiles`) by removing the tiles they have used. Also updates the player's score (`PlayerScore`) with value of their word.
 
 ### `UpdateScoreWithPenalty(PlayerScore, PlayerTiles, TileDictionary)`
+Reduces the player's final score (`PlayerScore`) by the value of the remaining tiles in their hand (`PlayerTiles`).
 
 ### `GetChoice()`
+Prompts the player to play a word or make a menu choice.
 
 ### `GetNewTileChoice()`
+Prompts the player for their choice regarding receiving new tiles.
 
 ### `DisplayTilesInHand(PlayerTiles)`
+Prints the contents of the player's hand (`PlayerTiles`).
 
 ### `HaveTurn(PlayerName, PlayerTiles, PlayerTilesPlayed, PlayerScore, TileDictionary, TileQueue, AllowedWords, MaxHandSize, NoOfEndOfTurnTiles)`
+Initiates the player's (`PlayerName`) turn, printing the player's hand of tiles (`PlayerTiles`) and prompting for input with menu choices. Validates player's entry and updates their `PlayerTiles` and `PlayerScore` appropriately, refilling the `TileQueue` where necessary.
 
 ### `DisplayWinner(PlayerOneScore, PlayerTwoScore)`
+Compares the player's scores and prints the appropriate message.
 
 ### `PlayGame(AllowedWords, TileDictionary, RandomStart, StartHandSize, MaxHandSize, MaxTilesPlayed, NoOfEndOfTurnTiles)`
+Begins the game, declaring scores, the tile queue and starting hands.
 
 ### `DisplayMenu()`
+Prints the main menu, but does not prompt the user for any input.
 
 ### `Main()`
+Initiates the program.
