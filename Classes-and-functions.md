@@ -3,7 +3,7 @@ Here you will find information on the different classes and functions used.
 
 ## Classes
 ### `QueueOfTiles(MaxSize)`
-Generates a tile queue, with length _MaxSize_, from which the player's tiles are drawn and placed in their hands.
+Generates a tile queue, with length `MaxSize`, from which the player's tiles are drawn and placed in their hands.
 
  * **`QueueOfTiles.IsEmpty(self)`**
 
