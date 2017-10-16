@@ -1,7 +1,6 @@
-# Classes and functions
 Here you will find information on the different classes and functions used.
 
-## Classes
+# Classes
 ### `QueueOfTiles(MaxSize)`
 Generates a tile queue, with length `MaxSize`, from which the player's tiles are drawn and placed in their hands.
 
@@ -21,7 +20,7 @@ Adds random tiles to the end of the `TileQueue`, sourced from the `TileLibrary` 
 
 Prints the contents of the `TileQueue` on screen.
 
-## Functions
+# Functions
 ### `CreateTileLibrary()`
 Generates the list of tiles available for use in the game.
 
